@@ -1,0 +1,37 @@
+# Node modules
+node_modules/
+
+# VS Code extension packages
+*.vsix
+
+# Build outputs
+out/
+dist/
+build/
+
+# TypeScript build info
+*.tsbuildinfo
+
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.*
+
+# Coverage
+coverage/
+.nyc_output/
+
+# VS Code test workspace storage
+.vscode-test/
+
+# VS Code settings (optional)
+.vscode/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
